@@ -1,6 +1,25 @@
 {
   "projects": [
     {
+      "name": "Cycle Works",
+      "description": "Cycle Works is a scheduling app for bike shops, built from my experience co-owning one. It helps shops plan repair bookings around who's working that day, with support for people working across multiple shops. A Toronto shop is using it now, and their feedback helps me decide what to build next.",
+      "href": "https://urbane-calender.vercel.app/",
+      "image": "/cycle-works.png",
+      "tags": ["TypeScript", "NextJS", "React", "TailwindCSS", "PostgreSQL", "Supabase", "Shadcn/ui"],
+      "links": [
+        {
+          "name": "Website",
+          "href": "https://urbane-calender.vercel.app/",
+          "icon": "globe"
+        },
+        {
+          "name": "Source",
+          "href": "https://github.com/David-McCaig/urbane-calender",
+          "icon": "github"
+        }
+      ]
+    },
+    {
       "name": "EvenShare",
       "description": "EvenShare is a simple app for easily splitting expenses with others. Users can create groups by inviting family or friends via email, allowing everyone to join and track shared costs. The app helps streamline managing expenses within groups, making it easier to stay organized and settled up.",
       "href": "https://split-bill-427e2.web.app/",
