@@ -1,21 +1,13 @@
-import React, { lazy, Suspense } from 'react';
-import { LucideProps } from 'lucide-react';
-import dynamicIconImports from 'lucide-react/dynamicIconImports';
+import { Github, Globe, Linkedin, Mail, type LucideProps } from "lucide-react";
+import type { IconLink } from "@/lib/schemas";
 
-const fallback = <div style={{ background: '#ddd', width: 24, height: 24 }}/>
+const icons = { github: Github, globe: Globe, linkedin: Linkedin, mail: Mail };
 
-interface IconProps extends Omit<LucideProps, 'ref'> {
-  name: keyof typeof dynamicIconImports;
+interface IconProps extends Omit<LucideProps, "ref"> {
+  name: IconLink["icon"];
 }
 
-const Icon = ({ name, ...props }: IconProps) => {
-  const LucideIcon = lazy(dynamicIconImports[name]);
-
-  return (
-    <Suspense fallback={fallback}>
-      <LucideIcon {...props} />
-    </Suspense>
-  );
+export default function Icon({ name, ...props }: IconProps) {
+  const LucideIcon = icons[name];
+  return <LucideIcon {...props} />;
 }
-
-export default Icon

@@ -32,7 +32,7 @@ export function ProjectCard({ project }: Props) {
               alt={name}
               width={500}
               height={300}
-              className={`h-40 w-full rounded-md border border-black/10 object-top dark:border-transparent ${image === "/evenshare.png" ? "object-contain" : "object-cover"}`}
+              className={`h-40 w-full rounded-md border border-black/10 object-top dark:rounded-none dark:border-transparent ${image === "/evenshare.png" ? "object-contain" : "object-cover"}`}
             />
           </Link>
         )}
